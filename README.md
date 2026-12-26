@@ -17,6 +17,6 @@ I make iPhone and Mac apps at Innovana Thinklabs, mostly in SwiftUI. Some of the
 
 **Molt** finds near-identical photos, spots pictures of your bank card or Aadhaar, and locks private ones in an encrypted vault. It all runs on the iPhone. Nobody has ever scrolled through their camera roll and thought "wow, so organized."
 
-### On this page
+### Where's the code?
 
-Most of my code is in private repos, so there isn't much Swift to read here. What's public is [FIR Legal Section Recommender](https://github.com/Devanshsharma11/Fir_helper): describe an incident in plain English and it suggests which legal sections might apply.
+Mostly in private repos. The App Store links above are the best way to see my work, and [my resume](https://devanshsharma-resume.netlify.app) lets you try some of it in the browser.
